@@ -1,0 +1,73 @@
+# ---------------------------------------
+# :lock: WordPress Core Files - Ignore All
+# ---------------------------------------
+/wp-admin/
+/wp-includes/
+index.php
+license.txt
+readme.html
+wp-*.php
+xmlrpc.php
+local-xdebuginfo.php
+# ---------------------------------------
+# :lock: Sensitive Files & Local Configs
+# ---------------------------------------
+wp-config.php
+.htaccess
+web.config
+.env
+.env.*  # optional if you use multiple env files
+# ---------------------------------------
+# :lock: Logs & SQL Dumps
+# ---------------------------------------
+*.log
+*.sql
+*.sqlite
+debug.log
+# ---------------------------------------
+# :gear: OS / Editor / IDE files
+# ---------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.sublime-project
+*.sublime-workspace
+.idea/
+.vscode/
+*.code-workspace
+# ---------------------------------------
+# :gear: Node / Composer Dependencies
+# ---------------------------------------
+node_modules/
+vendor/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+# ---------------------------------------
+# :package: WP-Content (uploads, cache, etc.)
+# ---------------------------------------
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+# ---------------------------------------
+# :white_check_mark: Themes & Plugins - Only Custom Ones
+# Adjust your theme/plugin names below
+# ---------------------------------------
+# Ignore all themes except your custom one
+wp-content/themes/*
+!wp-content/themes/LaureyService/
+# Ignore all plugins except your custom plugin(s)
+wp-content/plugins/*
+!wp-content/plugins/your-custom-plugin/
+# ---------------------------------------
+# :bricks: Build Artifacts (Optional)
+# ---------------------------------------
+*.min.css
+*.min.js
+*.map
+dist/
+build/
